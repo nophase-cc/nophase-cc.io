@@ -3,7 +3,7 @@
 # Optional announcement shown above the wordmark. Remove `news` to hide it.
 news:
   label: new
-  text: MIDIBRAIN 0.1 is public
+  text: MIDIBRAIN 0.2 is out
   url: /projects/midi-brain/
 
 # `search` is where launcher text goes when you pick the web row, or when

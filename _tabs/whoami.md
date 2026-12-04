@@ -33,8 +33,8 @@ getting in the way, so I built the piece I wanted.
 
 ## Projects right now
 
-[MIDIBRAIN](/projects/midi-brain/) 0.1 is the first one out in public, with the
-[source on GitHub](https://github.com/clewis10/midibrain).
+[MIDIBRAIN](/projects/midi-brain/) is the first one out in public, now at 0.2,
+with the [source on GitHub](https://github.com/clewis10/midibrain).
 
 {% assign project_posts = site.posts | where_exp: "post", "post.categories contains 'Projects'" | sort: "date" -%}
 {% for p in project_posts -%}
