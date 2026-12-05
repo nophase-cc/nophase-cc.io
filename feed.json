@@ -1,0 +1,175 @@
+{
+  "generated": "2026-12-05T21:54:47Z",
+  "columns": [
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "Mixpanel discloses new security breach impacting customers",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "date": "2026-12-05T20:33:30Z"
+        },
+        {
+          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "source": "BleepingComputer",
+          "date": "2026-12-05T19:29:11Z"
+        },
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "source": "The Hacker News",
+          "date": "2026-12-05T18:12:30Z"
+        },
+        {
+          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+          "source": "The Hacker News",
+          "date": "2026-12-05T17:28:53Z"
+        },
+        {
+          "title": "Exposing a Vulnerable Keycloak Server to the Internet",
+          "url": "https://isc.sans.edu/diary/rss/33576",
+          "source": "SANS ISC",
+          "date": "2026-12-04T17:26:31Z"
+        },
+        {
+          "title": "ISC Stormcast For Friday, December 4th, 2026",
+          "url": "https://isc.sans.edu/diary/rss/33574",
+          "source": "SANS ISC",
+          "date": "2026-12-04T02:30:12Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Network",
+      "items": [
+        {
+          "title": "Public: ExpertExpress Case Studies",
+          "url": "https://blog.ipspace.net/2026/12/public-case-studies/",
+          "source": "ipSpace.net",
+          "date": "2026-12-04T07:04:00Z"
+        },
+        {
+          "title": "Why SPF or DKIM can pass while DMARC fails",
+          "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
+          "source": "APNIC",
+          "date": "2026-12-03T23:41:22Z"
+        },
+        {
+          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "source": "Cloudflare",
+          "date": "2026-12-03T12:13:29Z"
+        },
+        {
+          "title": "What the RETN Order Exposes",
+          "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
+          "source": "RIPE Labs",
+          "date": "2026-12-03T09:38:12Z"
+        },
+        {
+          "title": "Default Routes or Full BGP Table for Internet Access?",
+          "url": "https://blog.ipspace.net/2026/12/partial-or-full-internet-routing/",
+          "source": "ipSpace.net",
+          "date": "2026-12-03T07:32:00Z"
+        },
+        {
+          "title": "APNIC and NNIX launch RPKI repository mirror and local training environment in China",
+          "url": "https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/",
+          "source": "APNIC",
+          "date": "2026-12-03T01:46:40Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Homelab",
+      "items": [
+        {
+          "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
+          "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+          "source": "ServeTheHome",
+          "date": "2026-12-05T18:00:01Z"
+        },
+        {
+          "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+          "url": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+          "source": "ServeTheHome",
+          "date": "2026-12-04T19:00:12Z"
+        },
+        {
+          "title": "M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
+          "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
+          "source": "CNX Software",
+          "date": "2026-12-04T17:01:13Z"
+        },
+        {
+          "title": "Self-Host Weekly (4 December 2026)",
+          "url": "https://selfh.st/weekly/2026-12-04/",
+          "source": "selfh.st",
+          "date": "2026-12-04T13:16:50Z"
+        },
+        {
+          "title": "Self-Hosting Wrapped: Year-in-Review Tools",
+          "url": "https://selfh.st/post/wrapped-year-in-review/",
+          "source": "selfh.st",
+          "date": "2026-12-04T11:22:00Z"
+        },
+        {
+          "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
+          "url": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/",
+          "source": "CNX Software",
+          "date": "2026-12-04T11:00:32Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Dev",
+      "items": [
+        {
+          "title": "Minisign 2 is here",
+          "url": "https://00f.net/2026/12/04/minisign2/",
+          "source": "Lobsters",
+          "date": "2026-12-05T21:49:17Z"
+        },
+        {
+          "title": "addEventListener discards duplicates",
+          "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926%2F",
+          "source": "Lobsters",
+          "date": "2026-12-05T20:14:36Z"
+        },
+        {
+          "title": "[$] A step toward scatterlist removal",
+          "url": "https://lwn.net/Articles/1111121/",
+          "source": "LWN",
+          "date": "2026-12-04T14:51:46Z"
+        },
+        {
+          "title": "Security updates for Friday",
+          "url": "https://lwn.net/Articles/1111598/",
+          "source": "LWN",
+          "date": "2026-12-04T14:15:12Z"
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "source": "GitHub Blog",
+          "date": "2026-12-02T18:30:34Z"
+        },
+        {
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "source": "GitHub Blog",
+          "date": "2026-11-30T17:30:00Z"
+        }
+      ],
+      "errors": [
+        "Hacker News"
+      ]
+    }
+  ]
+}
