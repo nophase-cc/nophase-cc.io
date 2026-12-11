@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-11T23:34:20Z",
+  "columns": [
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "source": "BleepingComputer",
+          "date": "2026-12-11T20:16:48Z"
+        },
+        {
+          "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+          "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+          "source": "BleepingComputer",
+          "date": "2026-12-11T19:28:28Z"
+        },
+        {
+          "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\"",
+          "url": "https://isc.sans.edu/diary/rss/33616",
+          "source": "SANS ISC",
+          "date": "2026-12-11T18:57:58Z"
+        },
+        {
+          "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+          "source": "The Hacker News",
+          "date": "2026-12-11T16:41:37Z"
+        },
+        {
+          "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+          "source": "The Hacker News",
+          "date": "2026-12-11T13:37:18Z"
+        },
+        {
+          "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+          "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+          "source": "Krebs on Security",
+          "date": "2026-12-11T13:07:34Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Network",
+      "items": [
+        {
+          "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+          "url": "https://blog.cloudflare.com/pq-your-domain/",
+          "source": "Cloudflare",
+          "date": "2026-12-11T15:59:41Z"
+        },
+        {
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "source": "Cloudflare",
+          "date": "2026-12-11T14:00:00Z"
+        },
+        {
+          "title": "Recap: Partial or Full Internet Routing Table",
+          "url": "https://blog.ipspace.net/2026/12/recap-partial-full-internet-routing/",
+          "source": "ipSpace.net",
+          "date": "2026-12-11T07:13:00Z"
+        },
+        {
+          "title": "Almost 30 years since Tonga’s first ping",
+          "url": "https://blog.apnic.net/2026/12/11/almost-30-years-since-tongas-first-ping/",
+          "source": "APNIC",
+          "date": "2026-12-11T03:15:13Z"
+        },
+        {
+          "title": "Worth Reading: Spanning Tree Deep Dive (Part 1)",
+          "url": "https://blog.ipspace.net/2026/12/worth-reading-stp-deep-dive/",
+          "source": "ipSpace.net",
+          "date": "2026-12-10T06:58:00Z"
+        },
+        {
+          "title": "[Podcast] Rolling the root key: What happened",
+          "url": "https://blog.apnic.net/2026/12/10/podcast-rolling-the-root-key-what-happened/",
+          "source": "APNIC",
+          "date": "2026-12-10T05:36:24Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Homelab",
+      "items": [
+        {
+          "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+          "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+          "source": "Jeff Geerling",
+          "date": "2026-12-11T21:10:00Z"
+        },
+        {
+          "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
+          "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+          "source": "ServeTheHome",
+          "date": "2026-12-11T19:58:31Z"
+        },
+        {
+          "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+          "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+          "source": "Jeff Geerling",
+          "date": "2026-12-11T15:00:00Z"
+        },
+        {
+          "title": "Self-Host Weekly (11 December 2026)",
+          "url": "https://selfh.st/weekly/2026-12-11/",
+          "source": "selfh.st",
+          "date": "2026-12-11T13:18:26Z"
+        },
+        {
+          "title": "M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package",
+          "url": "https://www.cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/",
+          "source": "CNX Software",
+          "date": "2026-12-11T10:13:19Z"
+        },
+        {
+          "title": "$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more",
+          "url": "https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/",
+          "source": "CNX Software",
+          "date": "2026-12-11T08:05:01Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Dev",
+      "items": [
+        {
+          "title": "Formally Verifying Authorization Decisions with Verus",
+          "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+          "source": "Lobsters",
+          "date": "2026-12-11T23:03:38Z"
+        },
+        {
+          "title": "Portable Markdown – a PDF alternative",
+          "url": "https://portablemarkdown.com",
+          "source": "Lobsters",
+          "date": "2026-12-11T21:33:11Z"
+        },
+        {
+          "title": "IBM banning communications about HashiCorp incident",
+          "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+          "source": "Hacker News",
+          "date": "2026-12-11T20:17:24Z"
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News",
+          "date": "2026-12-11T18:57:48Z"
+        },
+        {
+          "title": "Fedora Elections open until January 7",
+          "url": "https://lwn.net/Articles/1113190/",
+          "source": "LWN",
+          "date": "2026-12-11T17:21:45Z"
+        },
+        {
+          "title": "[$] Better response time on heterogeneous systems",
+          "url": "https://lwn.net/Articles/1112689/",
+          "source": "LWN",
+          "date": "2026-12-11T15:04:35Z"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
