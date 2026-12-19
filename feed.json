@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-19T17:09:28Z",
+  "columns": [
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+          "source": "BleepingComputer",
+          "date": "2026-12-19T15:26:32Z"
+        },
+        {
+          "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "source": "BleepingComputer",
+          "date": "2026-12-19T15:17:34Z"
+        },
+        {
+          "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+          "source": "The Hacker News",
+          "date": "2026-12-19T07:23:54Z"
+        },
+        {
+          "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+          "source": "The Hacker News",
+          "date": "2026-12-19T06:57:04Z"
+        },
+        {
+          "title": "ISC Stormcast For Friday, December 18th, 2026",
+          "url": "https://isc.sans.edu/diary/rss/33640",
+          "source": "SANS ISC",
+          "date": "2026-12-18T03:05:10Z"
+        },
+        {
+          "title": "Proactive Leadership Communication as Part of Incident Management",
+          "url": "https://isc.sans.edu/diary/rss/33636",
+          "source": "SANS ISC",
+          "date": "2026-12-18T01:04:20Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Network",
+      "items": [
+        {
+          "title": "Observing BGP during an RPKI outage",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "source": "Cloudflare",
+          "date": "2026-12-18T16:45:08Z"
+        },
+        {
+          "title": "The RIPE Chair Team Reports - December 2026",
+          "url": "https://labs.ripe.net/author/mirjam_kuhne/the-ripe-chair-team-reports-december-2026/",
+          "source": "RIPE Labs",
+          "date": "2026-12-18T09:59:18Z"
+        },
+        {
+          "title": "netlab 26.13: EVPN on cRPD, LAG on FortiOS, Better Error Messages",
+          "url": "https://blog.ipspace.net/2026/12/netlab-26-13/",
+          "source": "ipSpace.net",
+          "date": "2026-12-18T07:15:00Z"
+        },
+        {
+          "title": "When does a small GPU cluster need RDMA? RoCE on a single switch",
+          "url": "https://blog.apnic.net/2026/12/18/when-does-a-small-gpu-cluster-need-rdma-roce-on-a-single-switch/",
+          "source": "APNIC",
+          "date": "2026-12-18T04:41:16Z"
+        },
+        {
+          "title": "ICANN seeks candidates for nine leadership positions in 2027",
+          "url": "https://blog.apnic.net/2026/12/18/icann-seeks-candidates-for-nine-leadership-positions-in-2027/",
+          "source": "APNIC",
+          "date": "2026-12-18T00:30:00Z"
+        },
+        {
+          "title": "Observing BGP During the November RPKI Incident",
+          "url": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident/",
+          "source": "RIPE Labs",
+          "date": "2026-12-17T13:26:47Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Homelab",
+      "items": [
+        {
+          "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
+          "url": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
+          "source": "ServeTheHome",
+          "date": "2026-12-19T13:07:48Z"
+        },
+        {
+          "title": "LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs",
+          "url": "https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/",
+          "source": "CNX Software",
+          "date": "2026-12-19T03:53:50Z"
+        },
+        {
+          "title": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
+          "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/",
+          "source": "ServeTheHome",
+          "date": "2026-12-18T21:00:51Z"
+        },
+        {
+          "title": "Self-Host Weekly (18 December 2026)",
+          "url": "https://selfh.st/weekly/2026-12-18/",
+          "source": "selfh.st",
+          "date": "2026-12-18T13:11:47Z"
+        },
+        {
+          "title": "SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor",
+          "url": "https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/",
+          "source": "CNX Software",
+          "date": "2026-12-18T13:00:48Z"
+        },
+        {
+          "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+          "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+          "source": "Jeff Geerling",
+          "date": "2026-12-16T03:50:00Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Dev",
+      "items": [
+        {
+          "title": "Semantic Versioning is Dead",
+          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+          "source": "Lobsters",
+          "date": "2026-12-19T15:55:05Z"
+        },
+        {
+          "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+          "url": "https://arxiv.org/abs/2612.22869",
+          "source": "Lobsters",
+          "date": "2026-12-19T14:36:44Z"
+        },
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "date": "2026-12-19T14:06:24Z"
+        },
+        {
+          "title": "The Wastefulness of Tech",
+          "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+          "source": "Hacker News",
+          "date": "2026-12-19T13:30:02Z"
+        },
+        {
+          "title": "Nocera: BlueZ news 2026",
+          "url": "https://lwn.net/Articles/1115151/",
+          "source": "LWN",
+          "date": "2026-12-18T19:36:24Z"
+        },
+        {
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+          "source": "GitHub Blog",
+          "date": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
