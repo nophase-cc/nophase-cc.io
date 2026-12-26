@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-26T05:56:17Z",
+  "columns": [
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "source": "The Hacker News",
+          "date": "2026-12-25T22:10:54Z"
+        },
+        {
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "source": "The Hacker News",
+          "date": "2026-12-25T18:28:52Z"
+        },
+        {
+          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "source": "BleepingComputer",
+          "date": "2026-12-25T15:21:32Z"
+        },
+        {
+          "title": "Wireshark's Distribution Feature",
+          "url": "https://isc.sans.edu/diary/rss/33654",
+          "source": "SANS ISC",
+          "date": "2026-12-25T10:15:10Z"
+        },
+        {
+          "title": "Singapore healthcare data breach impacts 1.1 million people",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+          "source": "BleepingComputer",
+          "date": "2026-12-24T20:35:45Z"
+        },
+        {
+          "title": "Wireshark's Process Metadata Capture",
+          "url": "https://isc.sans.edu/diary/rss/33650",
+          "source": "SANS ISC",
+          "date": "2026-12-23T08:24:03Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Network",
+      "items": [
+        {
+          "title": "DNSSEC with ECDSA P-384",
+          "url": "https://blog.apnic.net/2026/12/24/dnssec-with-ecdsa-p-384/",
+          "source": "APNIC",
+          "date": "2026-12-23T23:17:48Z"
+        },
+        {
+          "title": "Three of the best: Security",
+          "url": "https://blog.apnic.net/2026/12/24/three-of-the-best-security-7/",
+          "source": "APNIC",
+          "date": "2026-12-23T22:45:00Z"
+        },
+        {
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source": "Cloudflare",
+          "date": "2026-12-23T20:11:04Z"
+        },
+        {
+          "title": "Happy Holidays and All the Best in 2027!",
+          "url": "https://blog.ipspace.net/2026/12/wrapup-2026/",
+          "source": "ipSpace.net",
+          "date": "2026-12-23T10:01:00Z"
+        },
+        {
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "source": "Cloudflare",
+          "date": "2026-12-22T20:50:57Z"
+        },
+        {
+          "title": "Public Videos: NETCONF",
+          "url": "https://blog.ipspace.net/2026/12/netconf-videos/",
+          "source": "ipSpace.net",
+          "date": "2026-12-22T06:54:00Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Homelab",
+      "items": [
+        {
+          "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
+          "url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
+          "source": "ServeTheHome",
+          "date": "2026-12-26T04:17:51Z"
+        },
+        {
+          "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
+          "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+          "source": "CNX Software",
+          "date": "2026-12-26T04:00:46Z"
+        },
+        {
+          "title": "Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB",
+          "url": "https://www.servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb/",
+          "source": "ServeTheHome",
+          "date": "2026-12-24T18:00:12Z"
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "source": "Jeff Geerling",
+          "date": "2026-12-24T15:00:00Z"
+        },
+        {
+          "title": "Avalue RIPAC-1039 – An Intel N150 mini POS terminal with dual display, built-in thermal printer",
+          "url": "https://www.cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer/",
+          "source": "CNX Software",
+          "date": "2026-12-24T13:00:59Z"
+        },
+        {
+          "title": "Self-Host Weekly (18 December 2026)",
+          "url": "https://selfh.st/weekly/2026-12-18/",
+          "source": "selfh.st",
+          "date": "2026-12-18T13:11:47Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Dev",
+      "items": [
+        {
+          "title": "Handwritten Digit Recognition",
+          "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+          "source": "Lobsters",
+          "date": "2026-12-26T04:51:38Z"
+        },
+        {
+          "title": "Comparing parallel functional array languages: Programming and performance",
+          "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+          "source": "Lobsters",
+          "date": "2026-12-26T04:50:51Z"
+        },
+        {
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News",
+          "date": "2026-12-25T19:58:31Z"
+        },
+        {
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51053147",
+          "source": "Hacker News",
+          "date": "2026-12-25T19:53:20Z"
+        },
+        {
+          "title": "Ruby 4.1 released",
+          "url": "https://lwn.net/Articles/1116502/",
+          "source": "LWN",
+          "date": "2026-12-25T17:25:31Z"
+        },
+        {
+          "title": "Anacron backdoor discovered in Debian",
+          "url": "https://lwn.net/Articles/1116500/",
+          "source": "LWN",
+          "date": "2026-12-25T17:18:31Z"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
