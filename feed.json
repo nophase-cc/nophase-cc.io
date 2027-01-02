@@ -1,0 +1,175 @@
+{
+  "generated": "2027-01-02T15:22:04Z",
+  "columns": [
+    {
+      "title": "Security",
+      "items": [
+        {
+          "title": "The biggest cybersecurity and cyberattack stories of 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+          "source": "BleepingComputer",
+          "date": "2027-01-02T15:11:21Z"
+        },
+        {
+          "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+          "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+          "source": "The Hacker News",
+          "date": "2027-01-02T12:30:52Z"
+        },
+        {
+          "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+          "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+          "source": "The Hacker News",
+          "date": "2027-01-02T12:25:16Z"
+        },
+        {
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "source": "BleepingComputer",
+          "date": "2027-01-01T13:31:39Z"
+        },
+        {
+          "title": "Another site impersonating a legitimate software company to distribute malware",
+          "url": "https://isc.sans.edu/diary/rss/33666",
+          "source": "SANS ISC",
+          "date": "2027-01-01T13:20:57Z"
+        },
+        {
+          "title": "SANS Wouldn't Fire Me, So I Fired Myself",
+          "url": "https://isc.sans.edu/diary/rss/33664",
+          "source": "SANS ISC",
+          "date": "2026-12-31T12:39:55Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Network",
+      "items": [
+        {
+          "title": "Three of the best: New authors",
+          "url": "https://blog.apnic.net/2026/12/31/three-of-the-best-new-authors/",
+          "source": "APNIC",
+          "date": "2026-12-30T22:45:00Z"
+        },
+        {
+          "title": "Three of the best: Podcasts",
+          "url": "https://blog.apnic.net/2026/12/30/three-of-the-best-podcasts-6/",
+          "source": "APNIC",
+          "date": "2026-12-29T22:45:00Z"
+        },
+        {
+          "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source": "Cloudflare",
+          "date": "2026-12-23T20:11:04Z"
+        },
+        {
+          "title": "Happy Holidays and All the Best in 2027!",
+          "url": "https://blog.ipspace.net/2026/12/wrapup-2026/",
+          "source": "ipSpace.net",
+          "date": "2026-12-23T10:01:00Z"
+        },
+        {
+          "title": "Introducing Autonomous WAF: The attack is in the pattern",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "source": "Cloudflare",
+          "date": "2026-12-22T20:50:57Z"
+        },
+        {
+          "title": "Public Videos: NETCONF",
+          "url": "https://blog.ipspace.net/2026/12/netconf-videos/",
+          "source": "ipSpace.net",
+          "date": "2026-12-22T06:54:00Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Homelab",
+      "items": [
+        {
+          "title": "NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core",
+          "url": "https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/",
+          "source": "CNX Software",
+          "date": "2027-01-02T04:55:39Z"
+        },
+        {
+          "title": "JetKVM Mini Wired Quick Look",
+          "url": "https://www.servethehome.com/jetkvm-mini-wired-quick-look/",
+          "source": "ServeTheHome",
+          "date": "2027-01-01T22:34:47Z"
+        },
+        {
+          "title": "Self-Host Weekly (1 January 2027)",
+          "url": "https://selfh.st/weekly/2027-01-01/",
+          "source": "selfh.st",
+          "date": "2027-01-01T13:04:36Z"
+        },
+        {
+          "title": "STH Q4 2026 Letter from the Editor Everything is Different",
+          "url": "https://www.servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different/",
+          "source": "ServeTheHome",
+          "date": "2027-01-01T03:58:25Z"
+        },
+        {
+          "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+          "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
+          "source": "Jeff Geerling",
+          "date": "2026-12-31T20:40:00Z"
+        },
+        {
+          "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+          "url": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+          "source": "Jeff Geerling",
+          "date": "2026-12-31T15:30:00Z"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "title": "Dev",
+      "items": [
+        {
+          "title": "Navigating The Future Of Open Source",
+          "url": "https://www.aeracode.org/2027/01/02/navigating-future-open-source/",
+          "source": "Lobsters",
+          "date": "2027-01-02T15:15:14Z"
+        },
+        {
+          "title": "Scrapbook · One cache API for every PHP cache backend",
+          "url": "https://www.scrapbook.cash/",
+          "source": "Lobsters",
+          "date": "2027-01-02T15:04:07Z"
+        },
+        {
+          "title": "Security updates for Friday",
+          "url": "https://lwn.net/Articles/1117214/",
+          "source": "LWN",
+          "date": "2027-01-01T14:09:11Z"
+        },
+        {
+          "title": "Niri 26.12 released",
+          "url": "https://lwn.net/Articles/1117144/",
+          "source": "LWN",
+          "date": "2026-12-31T14:17:58Z"
+        },
+        {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "source": "GitHub Blog",
+          "date": "2026-12-30T16:00:00Z"
+        },
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "source": "GitHub Blog",
+          "date": "2026-12-29T16:00:00Z"
+        }
+      ],
+      "errors": [
+        "Hacker News"
+      ]
+    }
+  ]
+}
